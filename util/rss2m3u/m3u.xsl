@@ -22,7 +22,8 @@
 </xsl:template>
 
 <xsl:template match="rss/channel">
-<xsl:text>#EXTM3U&#10;</xsl:text>
+<xsl:text>#EXTGENRE:&#10;</xsl:text>
+<xsl:text>#EXTIMG:local&#10;</xsl:text>
 <xsl:apply-templates select="item"/>
 </xsl:template>
 
